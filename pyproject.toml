@@ -5,5 +5,5 @@ description = "Dependency fixture for the Bridgewatch security findings and draf
 readme = "README.md"
 requires-python = ">=3.12,<3.13"
 dependencies = [
-    "fastapi==0.168.1",
+    "fastapi==0.109.0",
 ]
